@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ollama LLaMA2 Chat — Fancy UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="chat-card">
+      <header class="chat-header">
+        <div class="title">LLaMA2 · Local Chat</div>
+        <div class="subtitle">Running via Ollama (llama2:7b)</div>
+      </header>
+
+      <main class="chat-body" id="chatBody">
+        <!-- messages appear here -->
+      </main>
+
+      <footer class="chat-footer">
+        <input id="inputMsg" type="text" placeholder="Say hi to the model..." autocomplete="off" />
+        <button id="sendBtn">Send</button>
+      </footer>
+    </div>
+  </div>
+
+  <template id="tpl-user">
+    <div class="bubble user">
+      <div class="bubble-inner">
+        <div class="role">You</div>
+        <div class="text"></div>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-bot">
+    <div class="bubble bot">
+      <div class="bubble-inner">
+        <div class="role">Assistant</div>
+        <div class="text"></div>
+      </div>
+    </div>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
